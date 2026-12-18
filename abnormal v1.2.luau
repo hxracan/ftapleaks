@@ -1,3 +1,5 @@
+-- fully skidded script (abnormal v1.2) im huracan hi the owner is a chud
+
 local bundle = {}
 bundle["Interface"] = "local requireModule = ...\
 local cloneref = (cloneref or clonereference or function(instance: any)\
